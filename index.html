@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>花信 · 十二月令古画数字化交互作品</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-nav" id="siteNav">
+  <a href="#top" class="brand">
+    <svg viewBox="-22 -22 44 44" aria-hidden="true" id="brandMark"></svg>
+    <span class="brand-cn">花信</span>
+    <span class="brand-en">HUAXIN</span>
+  </a>
+  <nav class="nav-links" aria-label="页面导航">
+    <a href="#thesis">缘起</a>
+    <a href="#mechanism">交互机制</a>
+    <a href="#archive">十二月令</a>
+    <a href="#exhibition">海报与展板</a>
+  </nav>
+  <a class="nav-cta" href="huaxin.html" target="_blank" rel="noopener">体验作品 ↗</a>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow">数字媒体艺术 · 交互视觉作品 · 2027</div>
+      <h1>花信<span class="seal">花<br>信</span></h1>
+      <p class="hero-lead">以北京故宫博物院十二幅花卉典藏为构图母本，在浏览器中由原画直接晕开四季庭院。</p>
+      <div class="hero-actions">
+        <a class="btn-solid" href="huaxin.html" target="_blank" rel="noopener">打开完整网页作品 ↗</a>
+        <a class="btn-line" href="#archive">浏览十二月令</a>
+      </div>
+      <dl class="hero-stats">
+        <div><dt>典藏母本</dt><dd>12 幅</dd></div>
+        <div><dt>构图偏移</dt><dd>0 px</dd></div>
+        <div><dt>季候粒子</dt><dd>12 套</dd></div>
+        <div><dt>运行方式</dt><dd>离线单页</dd></div>
+      </dl>
+    </div>
+
+    <div class="hero-visual">
+      <div class="curtain-box" id="heroCurtain" aria-label="拖动对比故宫原画与重绘场景">
+        <img src="assets/scene/05.webp" alt="五月石榴四季重绘场景">
+        <img class="curtain-top" id="heroTop" src="assets/orig/05.webp" alt="清 汪承霈 榴花萱草图轴原画">
+        <div class="curtain-line" id="heroLine"></div>
+        <div class="curtain-knob" id="heroKnob">⇄</div>
+        <span class="c-tag left">清 · 汪承霈原画</span>
+        <span class="c-tag right">重绘场景</span>
+      </div>
+      <div class="visual-cap">左右拖动中线，核对五月石榴花枝与重绘场景的构图重合。</div>
+    </div>
+  </section>
+
+  <!-- Editorial Thesis -->
+  <section class="section paper-band" id="thesis">
+    <div class="section-head reveal">
+      <span class="idx">01 / CONCEPT</span>
+      <h2>不是植物识别工具，而是把十二个月排成可浏览的时间。</h2>
+      <p>从清代白玉月令组佩与故宫十二花神随身镜出发，保留“一月一花”的文化骨架，用克制的当代展陈语言替代常见的国潮模板堆砌。</p>
+    </div>
+    <div class="principle-grid">
+      <article class="principle reveal">
+        <span class="p-num">I</span>
+        <h3>初始态保留真实原画</h3>
+        <p>摒弃生硬的居中白框与过度降饱和底图，让宋、明、清古画本身沿纸绢边缘自然延展，完整保留宋人团扇形制与笔墨肌理。</p>
+      </article>
+      <article class="principle reveal">
+        <span class="p-num">II</span>
+        <h3>拒绝俗气装饰与立绘</h3>
+        <p>不画古装人物、不堆正红描金与繁琐边框。花神以核校古诗与小字展签出场，色彩只让位于花朵与四季天光。</p>
+      </article>
+      <article class="principle reveal">
+        <span class="p-num">III</span>
+        <h3>每一帧都可独立成画</h3>
+        <p>所有界面采用极简磨砂玻璃条与左侧安全区竖排诗词，适配桌面宽屏、笔记本与手机竖屏，并支持 A4 横版展签打印。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Dark Showcase Band: Mechanics -->
+  <section class="section ink-band" id="mechanism">
+    <div class="section-head light reveal">
+      <span class="idx">02 / INTERACTION</span>
+      <h2>从花心醒来，于古绢之上晕开四季。</h2>
+      <p>取消中间过渡图，直接建立「对齐原画 → 满幅场景」双层共享画布。无论是鼠标轻拂、摄像头挥手还是点击绽放，花朵都在原地完成从平面古画到流动空间的蜕变。</p>
+    </div>
+
+    <div class="step-trio reveal">
+      <figure>
+        <img src="assets/ui/step1_orig.webp" alt="原画初始态">
+        <figcaption><span class="mono">01</span> <strong>原画静置</strong> · 1600×900 同构对齐古绢底，氛围克制如展厅陈列。</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/ui/step2_mid.webp" alt="花心径向晕开过渡态">
+        <figcaption><span class="mono">02</span> <strong>花心晕开</strong> · 主花锚点向外柔羽扩散，边缘沁出本花系淡墨过渡。</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/ui/step3_full.webp" alt="四季重绘全屏态">
+        <figcaption><span class="mono">03</span> <strong>四季苏醒</strong> · 呼吸缩放、鼠标视差、光雾漂移与季候粒子全量激活。</figcaption>
+      </figure>
+    </div>
+
+    <div class="mech-duo reveal">
+      <div class="mech-cards">
+        <figure class="mini-shot">
+          <img src="assets/ui/lotus_mid.webp" alt="六月荷花团扇过渡态">
+          <figcaption>宋人团扇破框入池（06 荷花 · 夏雨涟漪）</figcaption>
+        </figure>
+        <figure class="mini-shot">
+          <img src="assets/ui/hosta_mid.webp" alt="七月玉簪明暗切换">
+          <figcaption>白纸入夜动态字色切换（07 玉簪 · 65% 阈值）</figcaption>
+        </figure>
+      </div>
+      <div class="spec-table">
+        <div class="spec-row"><span>构图对齐</span><strong>边缘梯度配准 + 50/50 叠图复核</strong></div>
+        <div class="spec-row"><span>绽放节奏</span><strong>真实进度测量 · 90% 阈值 · 2.8s 缓动</strong></div>
+        <div class="spec-row"><span>季候动态</span><strong>雪 / 春雨 / 夏雨池漪 / 四瓣金桂 / 霜晶</strong></div>
+        <div class="spec-row"><span>谱系切换</span><strong>民间通行 / 俞樾考据 / 吴友如本</strong></div>
+        <div class="spec-row"><span>交互输入</span><strong>鼠标拖划 · 滚轮翻月 · 可选本地手势</strong></div>
+        <div class="spec-row"><span>展陈模式</span><strong>A4 横版展签打印 · ?mode=kiosk 轮播</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12 Months Archive -->
+  <section class="section paper-band" id="archive">
+    <div class="archive-top reveal">
+      <div class="section-head compact">
+        <span class="idx">03 / TWELVE MONTHS</span>
+        <h2>十二月令档案</h2>
+        <p>点击任意花令卡片，对照北京故宫博物院原画与重绘场景。</p>
+      </div>
+      <div class="season-tabs" role="tablist" aria-label="季节筛选">
+        <button type="button" class="s-tab on" data-season="all">全部 12</button>
+        <button type="button" class="s-tab" data-season="spring">春</button>
+        <button type="button" class="s-tab" data-season="summer">夏</button>
+        <button type="button" class="s-tab" data-season="autumn">秋</button>
+        <button type="button" class="s-tab" data-season="winter">冬</button>
+      </div>
+    </div>
+    <div class="archive-grid" id="archiveGrid"></div>
+  </section>
+
+  <!-- Exhibition Posters & Boards -->
+  <section class="section sand-band" id="exhibition">
+    <div class="section-head reveal">
+      <span class="idx">04 / EXHIBITION SYSTEM</span>
+      <h2>海报、展板与多端呈现</h2>
+      <p>与网页共享同一套色板、网格与思源宋体字阶，形成线上展示主页、线下三联 80×120 cm 竞赛展板与四张 A3 系列海报的完整视觉体系。</p>
+    </div>
+
+    <div class="poster-grid reveal">
+      <figure><img src="assets/posters/p1.webp" alt="主海报 花信总览"><figcaption>POSTER 01 · 主海报 · 花信总览</figcaption></figure>
+      <figure><img src="assets/posters/p2.webp" alt="主题海报 六月荷"><figcaption>POSTER 02 · 主题 · 六月清涟</figcaption></figure>
+      <figure><img src="assets/posters/p3.webp" alt="主题海报 七月玉簪"><figcaption>POSTER 03 · 夜色 · 七月玉簪</figcaption></figure>
+      <figure><img src="assets/posters/p4.webp" alt="总谱海报 十二花信"><figcaption>POSTER 04 · 总谱 · 十二花信</figcaption></figure>
+    </div>
+
+    <div class="board-schematic reveal">
+      <div class="board-col">
+        <div class="board-top"><span>BOARD 01</span><span>80 × 120 cm</span></div>
+        <h3>缘起与主视觉</h3>
+        <p>The Vision · 石榴双态主视觉、选题背景、三条反俗设计纪律与十二花瓣结构演变。</p>
+        <div class="b-blocks"><i style="height:44%"></i><i style="height:26%"></i><i style="height:18%"></i></div>
+      </div>
+      <div class="board-col">
+        <div class="board-top"><span>BOARD 02</span><span>80 × 120 cm</span></div>
+        <h3>对齐与交互机制</h3>
+        <p>The Deep Dive · 三帧动效因果、荷花团扇剖面、卷帘对照实证及明暗动态字色切换。</p>
+        <div class="b-blocks"><i style="height:22%"></i><i style="height:48%"></i><i style="height:18%"></i></div>
+      </div>
+      <div class="board-col">
+        <div class="board-top"><span>BOARD 03</span><span>80 × 120 cm</span></div>
+        <h3>十二月令与落地</h3>
+        <p>The Impact · 十二场景矩阵、多端与展签 Mockup、三套花神谱系表及体验二维码。</p>
+        <div class="b-blocks"><i style="height:50%"></i><i style="height:20%"></i><i style="height:18%"></i></div>
+      </div>
+    </div>
+
+    <div class="mobile-strip reveal">
+      <div class="mob-copy">
+        <span class="idx">RESPONSIVE</span>
+        <h3>桌面宽屏与移动端一致体验</h3>
+        <p>针对 1440×900、1280×720 与 390×844 竖屏分别优化了竖排诗词安全区、操作栏间距与双行六列月令刻度，离线单文件双击即可在汇报电脑或展厅屏上直接运行。</p>
+        <div class="mob-tags"><span>HTML5 Canvas</span><span>Zero Dependencies</span><span>A4 Print Ready</span></div>
+      </div>
+      <div class="mob-frame">
+        <img src="assets/ui/mobile_view.webp" alt="花信手机端 390x844 界面预览">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="foot-left">
+    <div class="f-title">花信 · 墨绽新花</div>
+    <p>原画母本全部参考北京故宫博物院官方数字典藏（数字文物库 / 故宫名画记），相关影像仅用于课程学习与作品汇报。</p>
+  </div>
+  <div class="foot-right">
+    <div><strong>创作者</strong><span>朱涛 · 数字媒体艺术 · 2027</span></div>
+    <div><strong>入口</strong><a href="huaxin.html" target="_blank" rel="noopener">打开交互网页 ↗</a></div>
+  </div>
+</footer>
+
+<dialog id="flowerModal">
+  <button type="button" class="m-close" id="mClose" aria-label="关闭">×</button>
+  <div id="mBody"></div>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
